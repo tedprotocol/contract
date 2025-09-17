@@ -4,7 +4,7 @@ pragma solidity ^0.8.6;
 /**
  * @title TEDP Token Final V3 - Production Ready
  * @author TED Protocol Team
- * @notice 최종 배포 버전 - 2025년 1월 14일
+ * @notice 최종 배포 버전 - 2025년 9월 14일
  * @dev TRON 메인넷 배포용 최종 버전
  * 
  * ✅ 핵심 특징:
